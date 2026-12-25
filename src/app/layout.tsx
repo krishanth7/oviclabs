@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import LayoutShell from "@/components/LayoutShell";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const geistSans = Geist({
@@ -60,10 +61,8 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
-      <body className="min-h-screen bg-gray-50 text-neutral-900 flex flex-col font-sans">
-        <main className="flex-grow">
-          {children}
-        </main>
+      <body className="min-h-screen bg-white text-neutral-900 flex flex-col font-sans">
+        <LayoutShell>{children}</LayoutShell>
         <SpeedInsights />
       </body>
     </html>

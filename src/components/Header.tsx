@@ -94,6 +94,7 @@ export default function Header() {
               src="/logo.png"
               alt="Logo"
               fill
+              unoptimized
               className="object-cover"
             />
           </motion.div>
