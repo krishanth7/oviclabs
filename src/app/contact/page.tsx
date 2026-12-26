@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import ContactPageClient from '@/components/contact/ContactPageClient';
+import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Contact | OVIC Labs',
@@ -13,7 +14,9 @@ export const metadata: Metadata = {
     description:
       'Have questions about our robotics platforms, enterprise partnerships, or media inquiries? Connect with OVIC Labs.',
     url: '/contact',
-    siteName: 'OVIC Labs',
+    siteName: SITE_NAME,
+    images: [DEFAULT_OG_IMAGE],
+    locale: 'en_US',
     type: 'website',
   },
   twitter: {
@@ -21,6 +24,9 @@ export const metadata: Metadata = {
     title: 'Contact | OVIC Labs',
     description:
       'Connect with OVIC Labs regarding autonomous robotics platforms, enterprise partnerships, or media inquiries.',
+    site: '@oviclabs',
+    creator: '@oviclabs',
+    images: [DEFAULT_OG_IMAGE.url],
   },
 };
 
