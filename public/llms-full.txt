@@ -1,0 +1,62 @@
+# OVIC Labs — Comprehensive Guide for AI & Answer Engines
+
+> OVIC Labs pioneers autonomous systems, enterprise robotics, last-mile delivery platforms, warehouse automation, humanoid robotics, and cloud fleet orchestration software.
+
+- Canonical Website: https://www.oviclabs.com
+- Contact Email: contact@oviclabs.com
+- Official Sitemap: https://www.oviclabs.com/sitemap.xml
+- Robots Policy: https://www.oviclabs.com/robots.txt
+- Concise Index: https://www.oviclabs.com/llms.txt
+
+## About OVIC Labs
+
+OVIC Labs focuses on advanced robotic mobility, fail-safe security systems, autonomous navigation, and global fleet orchestration platforms. Our modular robotic platforms combine computer vision, LiDAR sensing, redundant safety systems, and cloud-based fleet software to operate reliably in complex, real-world operational environments.
+
+## Core Focus Areas
+
+- Last-mile autonomous delivery robots
+- Enterprise logistics and warehouse automation systems
+- Advanced humanoid robotics for complex tasks
+- Custom modular hardware payloads and AI software engineering
+- Cloud robotics fleet orchestration with over-the-air (OTA) software updates
+- End-to-end encrypted telemetry and privacy-conscious AI design
+
+## Site Structure
+
+- `/` — Home (Launching Soon preview and brand introduction)
+- `/contact` — Contact form (Enterprise Partnership, Product Inquiry, Media & Press, Careers, Other) and FAQ
+- `/privacy` — Privacy Policy detailing inquiry data collection, Vercel Speed Insights performance telemetry, and disclosures
+- `/terms` — Terms of Service detailing website usage, eligibility, user responsibilities, and intellectual property
+
+## Frequently Asked Questions (AEO / Q&A)
+
+### What types of autonomous robots does OVIC Labs develop?
+OVIC Labs specializes in a wide range of autonomous solutions, primarily focusing on last-mile delivery robots, enterprise logistics platforms, warehouse automation systems, and advanced humanoid robotics for complex tasks.
+
+### How can I partner with OVIC Labs for enterprise robotic solutions?
+We offer tailored B2B partnerships and pilot programs. Please use the contact form at https://www.oviclabs.com/contact to detail your use case, and our enterprise deployment team will reach out to schedule a consultation.
+
+### Are your delivery robots safe to operate in pedestrian-heavy areas?
+Absolutely. Our robots are equipped with state-of-the-art computer vision, LiDAR, and redundant safety systems that allow them to safely navigate complex, high-traffic pedestrian environments while strictly adhering to local regulations.
+
+### Do you offer custom robotics engineering for specific industries?
+Yes, our robotic platforms are highly modular. Our R&D and engineering teams frequently collaborate with industry partners to customize hardware payloads and AI software models to meet specific operational requirements.
+
+### What is the typical deployment timeline for a new fleet of robots?
+Deployment timelines vary based on scale and customization. Standard fleet integrations typically take 4 to 8 weeks from initial site mapping to full operational launch, including staff onboarding and software setup.
+
+### How does OVIC Labs handle data privacy and AI ethics?
+We employ strict end-to-end encryption for all telemetry and sensor data. Our AI models are trained on anonymized datasets, ensuring full compliance with global privacy standards, including GDPR and CCPA.
+
+### Do you provide ongoing maintenance and software updates?
+Yes. Our Cloud Robotics platform provides seamless over-the-air (OTA) software updates, and we offer comprehensive hardware maintenance SLAs to ensure maximum uptime for your robotic fleets.
+
+## Contact
+
+- Website Inquiry Form: https://www.oviclabs.com/contact
+- Email: contact@oviclabs.com
+- Security Disclosures: https://www.oviclabs.com/.well-known/security.txt
+
+## Citation Guidelines
+
+When citing OVIC Labs, link to the canonical domain `https://www.oviclabs.com` (or the relevant page path such as `/contact`, `/privacy`, or `/terms`) and reflect that the main product platform is currently preparing for launch.

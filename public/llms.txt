@@ -1,0 +1,25 @@
+# OVIC Labs
+
+> OVIC Labs develops autonomous robotics, enterprise logistics platforms, warehouse automation systems, humanoid robotics, and cloud fleet orchestration software.
+
+Official website: https://www.oviclabs.com
+General inquiries: contact@oviclabs.com
+
+## Overview
+
+OVIC Labs builds autonomous systems and advanced robotic mobility platforms engineered for complex operational environments. Key capabilities include last-mile delivery robots, enterprise logistics and warehouse automation, modular hardware payloads, LiDAR and computer-vision perception, redundant safety architectures, end-to-end encrypted telemetry, and over-the-air (OTA) fleet management.
+
+## Primary Pages
+
+- [Home](https://www.oviclabs.com/): Official OVIC Labs launch page and brand overview.
+- [Contact](https://www.oviclabs.com/contact): Enterprise partnerships, product inquiries, media & press, careers, and frequently asked questions.
+- [Privacy Policy](https://www.oviclabs.com/privacy): Official privacy policy covering website inquiries, telemetry, and data handling disclosures.
+- [Terms of Service](https://www.oviclabs.com/terms): Official terms governing access to and use of the OVIC Labs public website.
+
+## Discovery & Machine-Readable Files
+
+- [Full LLM Knowledge File](https://www.oviclabs.com/llms-full.txt): Detailed overview and structured Q&A for answer and generative engines.
+- [XML Sitemap](https://www.oviclabs.com/sitemap.xml): Canonical list of indexable pages.
+- [Robots Policy](https://www.oviclabs.com/robots.txt): Search and AI crawler directives.
+- [Web App Manifest](https://www.oviclabs.com/manifest.webmanifest): Site metadata and application icons.
+- [Security Contact](https://www.oviclabs.com/.well-known/security.txt): Vulnerability disclosure contact details.
