@@ -1,8 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import LayoutShell from "@/components/LayoutShell";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,32 +15,74 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const googleSiteVerification =
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#ffffff",
+  colorScheme: "light",
+};
+
 export const metadata: Metadata = {
-  metadataBase: new URL('https://oviclabs.com'),
+  metadataBase: new URL(SITE_URL),
+  applicationName: SITE_NAME,
   title: "OVIC Labs | Autonomous Systems & Advanced Robotics",
-  description: "Pioneering the future of advanced robotic mobility, fail-safe security systems, and global fleet orchestration platforms.",
-  keywords: ["OVIC Labs", "Robotics", "Autonomous Navigation", "Fleet Orchestration", "Enterprise Robotics", "Artificial Intelligence", "Mobility Engineering"],
-  authors: [{ name: "OVIC Labs Engineering" }],
-  creator: "OVIC Labs",
+  description:
+    "Pioneering the future of advanced robotic mobility, fail-safe security systems, and global fleet orchestration platforms.",
+  keywords: [
+    "OVIC Labs",
+    "Robotics",
+    "Autonomous Navigation",
+    "Fleet Orchestration",
+    "Enterprise Robotics",
+    "Artificial Intelligence",
+    "Mobility Engineering",
+  ],
+  authors: [{ name: "OVIC Labs Engineering", url: SITE_URL }],
+  creator: SITE_NAME,
   publisher: "OVIC Labs International",
+  category: "technology",
+  referrer: "origin-when-cross-origin",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  ...(googleSiteVerification
+    ? {
+        verification: {
+          google: googleSiteVerification,
+        },
+      }
+    : {}),
   icons: {
-    icon: "/favicon.png",
+    icon: [{ url: "/favicon.png", type: "image/png" }],
     shortcut: "/favicon.png",
     apple: "/favicon.png",
   },
   openGraph: {
     title: "OVIC Labs | Autonomous Systems & Advanced Robotics",
-    description: "Designing dynamic physical architectures and versatile locomotion systems for complex operational environments.",
-    url: "https://oviclabs.com",
-    siteName: "OVIC Labs",
-    images: [
-      {
-        url: "/logo.png",
-        width: 800,
-        height: 800,
-        alt: "OVIC Labs Logo",
-      },
-    ],
+    description:
+      "Designing dynamic physical architectures and versatile locomotion systems for complex operational environments.",
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    images: [DEFAULT_OG_IMAGE],
     locale: "en_US",
     type: "website",
   },
@@ -47,7 +90,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "OVIC Labs | Autonomous Systems & Advanced Robotics",
     description: "Pioneering next-generation enterprise-grade robotic systems.",
-    images: ["/logo.png"],
+    site: "@oviclabs",
+    creator: "@oviclabs",
+    images: [DEFAULT_OG_IMAGE.url],
   },
 };
 
